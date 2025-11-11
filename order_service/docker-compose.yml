@@ -1,0 +1,64 @@
+version: "3.8"  # Optional in newer Docker Compose, but kept for clarity
+
+services:
+  auth_service:
+    build:
+      context: .  # Use the current directory as the Docker build context
+      dockerfile: Dockerfile  # Use Dockerfile in the context directory
+    container_name: order_services  # Set a fixed container name (optional, good for logging)
+    restart: on-failure  # Auto-restart the service if it crashes
+    ports:
+      - "5003:5000"  # Map host port 5001 to container port 5000
+    volumes:
+      - ./app:/app  # Mount local ./app to container /app (live code updates if reload enabled)
+    working_dir: /app  # Set working directory inside container (used by uvicorn command)
+    env_file:
+      - .env  # Load environment variables from .env file (keeps secrets out of YAML)
+    depends_on:
+      db:
+        condition: service_healthy  # Wait for DB to pass healthcheck before starting this service
+    command: ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "5000", "--reload"]
+    # Launch FastAPI app with live reload, accessible from outside the container
+
+  pgadmin:
+    image: dpage/pgadmin4  # Official pgAdmin image from Docker Hub
+    container_name: pgadmin_order_db  # Set a fixed name for the container
+    restart: always  # Always restart (useful for persistent admin service)
+    env_file:
+      - .env  # Load credentials from .env instead of hardcoding below
+    environment:
+      PGADMIN_DEFAULT_EMAIL: ${PGADMIN_DEFAULT_EMAIL}  # Admin email from env file
+      PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_DEFAULT_PASSWORD}  # Password from env file
+    ports:
+      - "5052:80"  # Expose pgAdmin UI on localhost:5050
+    depends_on:
+      - db  # Ensure database is up before starting pgAdmin
+
+  db:
+    image: postgres:15  # Use PostgreSQL version 15
+    container_name: postgres_order_db  # Fixed container name (good for network resolution)
+    restart: always  # Restart the DB if it crashes or the host reboots
+    env_file:
+      - .env  # Load DB credentials from .env
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}  # From .env
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}  # From .env
+      POSTGRES_DB: ${POSTGRES_DB}  # From .env
+    ports:
+      - "${AUTH_DB_PORT}:5432"  # Expose DB on host (be careful if running multiple DBs!)
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      # Persist PostgreSQL data across container rebuilds/restarts
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER}"]
+      # Check if DB is ready for connections using the user defined in .env
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  postgres_data:  # Named volume for DB persistence
+
+networks:
+  my_shared_network:
+    external: true

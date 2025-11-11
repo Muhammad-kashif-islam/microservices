@@ -1,0 +1,212 @@
+services:
+  # Database services - separate DB for each service
+  auth_db:
+    image: postgres:15
+    container_name: auth_db
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 1234
+      POSTGRES_DB: auth_db
+    ports:
+      - "5433:5432"
+    volumes:
+      - auth_db_data:/var/lib/postgresql/data
+    networks:
+      - msnet
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  order_db:
+    image: postgres:15
+    container_name: order_db
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 1234
+      POSTGRES_DB: order_db
+    ports:
+      - "5434:5432"
+    volumes:
+      - order_db_data:/var/lib/postgresql/data
+    networks:
+      - msnet
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  product_db:
+    image: postgres:15
+    container_name: product_db
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 1234
+      POSTGRES_DB: product_db
+    ports:
+      - "5435:5432"
+    volumes:
+      - product_db_data:/var/lib/postgresql/data
+    networks:
+      - msnet
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Kafka Infrastructure
+  zookeeper:
+    image: bitnami/zookeeper:latest
+    container_name: zookeeper
+    restart: always
+    environment:
+      ALLOW_ANONYMOUS_LOGIN: yes
+      ZOOKEEPER_CLIENT_PORT: 2181
+      ZOOKEEPER_TICK_TIME: 2000
+    ports:
+      - "2181:2181"
+    networks:
+      - msnet
+
+  kafka:
+    image: bitnami/kafka:3.4
+    container_name: kafka
+    restart: always
+    depends_on:
+      - zookeeper
+    environment:
+      - KAFKA_BROKER_ID=1
+      - KAFKA_CFG_ZOOKEEPER_CONNECT=zookeeper:2181
+      - ALLOW_PLAINTEXT_LISTENER=yes
+      - KAFKA_CFG_LISTENER_SECURITY_PROTOCOL_MAP=PLAINTEXT:PLAINTEXT
+      - KAFKA_CFG_LISTENERS=PLAINTEXT://0.0.0.0:9092
+      - KAFKA_CFG_ADVERTISED_LISTENERS=PLAINTEXT://kafka:9092
+      - KAFKA_CFG_INTER_BROKER_LISTENER_NAME=PLAINTEXT
+    ports:
+      - "9092:9092"
+    networks:
+      - msnet
+    volumes:
+      - kafka_data:/bitnami/kafka
+    healthcheck:
+      test: ["CMD-SHELL", "kafka-topics.sh --bootstrap-server localhost:9092 --list || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+
+  # Microservices
+  auth_service:
+    build: ./auth_service
+    container_name: auth_service
+    restart: always
+    depends_on:
+      auth_db:
+        condition: service_healthy
+      kafka:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://postgres:1234@auth_db:5432/auth_db
+      KAFKA_BOOTSTRAP_SERVERS: kafka:9092
+      SERVICE_PORT: 5000
+      JWT_SECRET: your_jwt_secret_here
+    ports:
+      - "5001:5000"
+    networks:
+      - msnet
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    volumes:
+      - ./auth_service:/app
+
+  order_service:
+    build: ./order_service
+    container_name: order_service
+    restart: always
+    depends_on:
+      order_db:
+        condition: service_healthy
+      kafka:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://postgres:1234@order_db:5432/order_db
+      KAFKA_BOOTSTRAP_SERVERS: kafka:9092
+      SERVICE_PORT: 5000
+    ports:
+      - "5002:5000"
+    networks:
+      - msnet
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    volumes:
+      - ./order_service:/app
+
+  product_service:
+    build: ./product_service
+    container_name: product_service
+    restart: always
+    depends_on:
+      product_db:
+        condition: service_healthy
+      kafka:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://postgres:1234@product_db:5432/product_db
+      KAFKA_BOOTSTRAP_SERVERS: kafka:9092
+      SERVICE_PORT: 5000
+    ports:
+      - "5003:5000"
+    networks:
+      - msnet
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    volumes:
+      - ./product_service:/app
+
+  apigateway_service:
+    build: ./apigateway_services
+    container_name: apigateway_service
+    restart: always
+    depends_on:
+      auth_service:
+        condition: service_healthy
+      order_service:
+        condition: service_healthy
+      product_service:
+        condition: service_healthy
+    environment:
+      AUTH_SERVICE_URL: http://auth_service:5000
+      ORDER_SERVICE_URL: http://order_service:5000
+      PRODUCT_SERVICE_URL: http://product_service:5000
+      KAFKA_BOOTSTRAP_SERVERS: kafka:9092
+    ports:
+      - "8000:8000"
+    networks:
+      - msnet
+    volumes:
+      - ./apigateway_services:/app
+
+volumes:
+  auth_db_data:
+  order_db_data:
+  product_db_data:
+  kafka_data:
+
+networks:
+  msnet:
+    driver: bridge

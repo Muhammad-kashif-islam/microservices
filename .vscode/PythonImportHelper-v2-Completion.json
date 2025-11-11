@@ -1,0 +1,994 @@
+[
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Request",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "status",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Request",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Depends",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "status",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Depends",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "status",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Response",
+        "importPath": "fastapi.responses",
+        "description": "fastapi.responses",
+        "isExtraImport": true,
+        "detail": "fastapi.responses",
+        "documentation": {}
+    },
+    {
+        "label": "httpx",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "httpx",
+        "description": "httpx",
+        "detail": "httpx",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "logging",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "logging",
+        "description": "logging",
+        "detail": "logging",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "bcrypt",
+        "importPath": "passlib.hash",
+        "description": "passlib.hash",
+        "isExtraImport": true,
+        "detail": "passlib.hash",
+        "documentation": {}
+    },
+    {
+        "label": "jwt",
+        "importPath": "jose",
+        "description": "jose",
+        "isExtraImport": true,
+        "detail": "jose",
+        "documentation": {}
+    },
+    {
+        "label": "JWTError",
+        "importPath": "jose",
+        "description": "jose",
+        "isExtraImport": true,
+        "detail": "jose",
+        "documentation": {}
+    },
+    {
+        "label": "jwt",
+        "importPath": "jose",
+        "description": "jose",
+        "isExtraImport": true,
+        "detail": "jose",
+        "documentation": {}
+    },
+    {
+        "label": "JWTError",
+        "importPath": "jose",
+        "description": "jose",
+        "isExtraImport": true,
+        "detail": "jose",
+        "documentation": {}
+    },
+    {
+        "label": "jwt",
+        "importPath": "jose",
+        "description": "jose",
+        "isExtraImport": true,
+        "detail": "jose",
+        "documentation": {}
+    },
+    {
+        "label": "JWTError",
+        "importPath": "jose",
+        "description": "jose",
+        "isExtraImport": true,
+        "detail": "jose",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timedelta",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "User",
+        "importPath": "app.models",
+        "description": "app.models",
+        "isExtraImport": true,
+        "detail": "app.models",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPBearer",
+        "importPath": "fastapi.security",
+        "description": "fastapi.security",
+        "isExtraImport": true,
+        "detail": "fastapi.security",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPBearer",
+        "importPath": "fastapi.security",
+        "description": "fastapi.security",
+        "isExtraImport": true,
+        "detail": "fastapi.security",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPAuthorizationCredentials",
+        "importPath": "fastapi.security",
+        "description": "fastapi.security",
+        "isExtraImport": true,
+        "detail": "fastapi.security",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPBearer",
+        "importPath": "fastapi.security",
+        "description": "fastapi.security",
+        "isExtraImport": true,
+        "detail": "fastapi.security",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPAuthorizationCredentials",
+        "importPath": "fastapi.security",
+        "description": "fastapi.security",
+        "isExtraImport": true,
+        "detail": "fastapi.security",
+        "documentation": {}
+    },
+    {
+        "label": "Tortoise",
+        "importPath": "tortoise",
+        "description": "tortoise",
+        "isExtraImport": true,
+        "detail": "tortoise",
+        "documentation": {}
+    },
+    {
+        "label": "fields",
+        "importPath": "tortoise",
+        "description": "tortoise",
+        "isExtraImport": true,
+        "detail": "tortoise",
+        "documentation": {}
+    },
+    {
+        "label": "Tortoise",
+        "importPath": "tortoise",
+        "description": "tortoise",
+        "isExtraImport": true,
+        "detail": "tortoise",
+        "documentation": {}
+    },
+    {
+        "label": "fields",
+        "importPath": "tortoise",
+        "description": "tortoise",
+        "isExtraImport": true,
+        "detail": "tortoise",
+        "documentation": {}
+    },
+    {
+        "label": "Tortoise",
+        "importPath": "tortoise",
+        "description": "tortoise",
+        "isExtraImport": true,
+        "detail": "tortoise",
+        "documentation": {}
+    },
+    {
+        "label": "fields",
+        "importPath": "tortoise",
+        "description": "tortoise",
+        "isExtraImport": true,
+        "detail": "tortoise",
+        "documentation": {}
+    },
+    {
+        "label": "fields",
+        "importPath": "tortoise",
+        "description": "tortoise",
+        "isExtraImport": true,
+        "detail": "tortoise",
+        "documentation": {}
+    },
+    {
+        "label": "asyncio",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "asyncio",
+        "description": "asyncio",
+        "detail": "asyncio",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "Model",
+        "importPath": "tortoise.models",
+        "description": "tortoise.models",
+        "isExtraImport": true,
+        "detail": "tortoise.models",
+        "documentation": {}
+    },
+    {
+        "label": "Model",
+        "importPath": "tortoise.models",
+        "description": "tortoise.models",
+        "isExtraImport": true,
+        "detail": "tortoise.models",
+        "documentation": {}
+    },
+    {
+        "label": "Model",
+        "importPath": "tortoise.models",
+        "description": "tortoise.models",
+        "isExtraImport": true,
+        "detail": "tortoise.models",
+        "documentation": {}
+    },
+    {
+        "label": "Model",
+        "importPath": "tortoise.models",
+        "description": "tortoise.models",
+        "isExtraImport": true,
+        "detail": "tortoise.models",
+        "documentation": {}
+    },
+    {
+        "label": "auth_router",
+        "importPath": "app.controllers.auth_controller",
+        "description": "app.controllers.auth_controller",
+        "isExtraImport": true,
+        "detail": "app.controllers.auth_controller",
+        "documentation": {}
+    },
+    {
+        "label": "lifespan",
+        "importPath": "app.helpers.tortoise_config",
+        "description": "app.helpers.tortoise_config",
+        "isExtraImport": true,
+        "detail": "app.helpers.tortoise_config",
+        "documentation": {}
+    },
+    {
+        "label": "lifespan",
+        "importPath": "app.helpers.tortoise_config",
+        "description": "app.helpers.tortoise_config",
+        "isExtraImport": true,
+        "detail": "app.helpers.tortoise_config",
+        "documentation": {}
+    },
+    {
+        "label": "lifespan",
+        "importPath": "app.helpers.tortoise_config",
+        "description": "app.helpers.tortoise_config",
+        "isExtraImport": true,
+        "detail": "app.helpers.tortoise_config",
+        "documentation": {}
+    },
+    {
+        "label": "CORSMiddleware",
+        "importPath": "fastapi.middleware.cors",
+        "description": "fastapi.middleware.cors",
+        "isExtraImport": true,
+        "detail": "fastapi.middleware.cors",
+        "documentation": {}
+    },
+    {
+        "label": "CORSMiddleware",
+        "importPath": "fastapi.middleware.cors",
+        "description": "fastapi.middleware.cors",
+        "isExtraImport": true,
+        "detail": "fastapi.middleware.cors",
+        "documentation": {}
+    },
+    {
+        "label": "Order",
+        "importPath": "app.models.order",
+        "description": "app.models.order",
+        "isExtraImport": true,
+        "detail": "app.models.order",
+        "documentation": {}
+    },
+    {
+        "label": "OrderItem",
+        "importPath": "app.models.order",
+        "description": "app.models.order",
+        "isExtraImport": true,
+        "detail": "app.models.order",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "order_router",
+        "importPath": "app.controllers.order_controler",
+        "description": "app.controllers.order_controler",
+        "isExtraImport": true,
+        "detail": "app.controllers.order_controler",
+        "documentation": {}
+    },
+    {
+        "label": "Product",
+        "importPath": "app.models.product",
+        "description": "app.models.product",
+        "isExtraImport": true,
+        "detail": "app.models.product",
+        "documentation": {}
+    },
+    {
+        "label": "DoesNotExist",
+        "importPath": "tortoise.exceptions",
+        "description": "tortoise.exceptions",
+        "isExtraImport": true,
+        "detail": "tortoise.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "product_router",
+        "importPath": "app.controllers.product_controller",
+        "description": "app.controllers.product_controller",
+        "isExtraImport": true,
+        "detail": "app.controllers.product_controller",
+        "documentation": {}
+    },
+    {
+        "label": "is_route_protected",
+        "kind": 2,
+        "importPath": "apigateway_services.app.main",
+        "description": "apigateway_services.app.main",
+        "peekOfCode": "def is_route_protected(service: str, path: str) -> bool:\n    \"\"\"Check if route needs authentication\"\"\"\n    if service not in PROTECTED_ROUTES:\n        return False\n    protected = PROTECTED_ROUTES[service]\n    if \"*\" in protected:\n        return True\n    return any(path.startswith(route) for route in protected)\nasync def verify_token(token: str):\n    \"\"\"Verify token ONCE at gateway and get user data\"\"\"",
+        "detail": "apigateway_services.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "apigateway_services.app.main",
+        "description": "apigateway_services.app.main",
+        "peekOfCode": "logger = logging.getLogger(__name__)\napp = FastAPI(title=\"API Gateway\")\n# Use async HTTP client - REMOVE the requests library completely\nclient = httpx.AsyncClient(timeout=30.0)\n# Service registry - Use INTERNAL ports (5000), not external ports\nSERVICES = {\n    \"auth\": os.getenv(\"AUTH_SERVICE_URL\", \"http://auth_service:5000\"),\n    \"product\": os.getenv(\"PRODUCT_SERVICE_URL\", \"http://product_service:5000\"), \n    \"order\": os.getenv(\"ORDER_SERVICE_URL\", \"http://order_service:5000\"),\n}",
+        "detail": "apigateway_services.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "apigateway_services.app.main",
+        "description": "apigateway_services.app.main",
+        "peekOfCode": "app = FastAPI(title=\"API Gateway\")\n# Use async HTTP client - REMOVE the requests library completely\nclient = httpx.AsyncClient(timeout=30.0)\n# Service registry - Use INTERNAL ports (5000), not external ports\nSERVICES = {\n    \"auth\": os.getenv(\"AUTH_SERVICE_URL\", \"http://auth_service:5000\"),\n    \"product\": os.getenv(\"PRODUCT_SERVICE_URL\", \"http://product_service:5000\"), \n    \"order\": os.getenv(\"ORDER_SERVICE_URL\", \"http://order_service:5000\"),\n}\n# Debug endpoint to test network - Fix this too",
+        "detail": "apigateway_services.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "client",
+        "kind": 5,
+        "importPath": "apigateway_services.app.main",
+        "description": "apigateway_services.app.main",
+        "peekOfCode": "client = httpx.AsyncClient(timeout=30.0)\n# Service registry - Use INTERNAL ports (5000), not external ports\nSERVICES = {\n    \"auth\": os.getenv(\"AUTH_SERVICE_URL\", \"http://auth_service:5000\"),\n    \"product\": os.getenv(\"PRODUCT_SERVICE_URL\", \"http://product_service:5000\"), \n    \"order\": os.getenv(\"ORDER_SERVICE_URL\", \"http://order_service:5000\"),\n}\n# Debug endpoint to test network - Fix this too\n@app.get(\"/test-connection\")\nasync def test_connection():",
+        "detail": "apigateway_services.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "SERVICES",
+        "kind": 5,
+        "importPath": "apigateway_services.app.main",
+        "description": "apigateway_services.app.main",
+        "peekOfCode": "SERVICES = {\n    \"auth\": os.getenv(\"AUTH_SERVICE_URL\", \"http://auth_service:5000\"),\n    \"product\": os.getenv(\"PRODUCT_SERVICE_URL\", \"http://product_service:5000\"), \n    \"order\": os.getenv(\"ORDER_SERVICE_URL\", \"http://order_service:5000\"),\n}\n# Debug endpoint to test network - Fix this too\n@app.get(\"/test-connection\")\nasync def test_connection():\n    \"\"\"Test connection to auth service\"\"\"\n    try:",
+        "detail": "apigateway_services.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "PROTECTED_ROUTES",
+        "kind": 5,
+        "importPath": "apigateway_services.app.main",
+        "description": "apigateway_services.app.main",
+        "peekOfCode": "PROTECTED_ROUTES = {\n    \"auth\": [],\n    \"product\": [\"create\", \"update\", \"delete\"],\n    \"order\": [\"*\"],\n}\ndef is_route_protected(service: str, path: str) -> bool:\n    \"\"\"Check if route needs authentication\"\"\"\n    if service not in PROTECTED_ROUTES:\n        return False\n    protected = PROTECTED_ROUTES[service]",
+        "detail": "apigateway_services.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "LoginSchema",
+        "kind": 6,
+        "importPath": "auth_service.app.controllers.auth_controller",
+        "description": "auth_service.app.controllers.auth_controller",
+        "peekOfCode": "class LoginSchema(BaseModel):\n    phone: str\n    password: str\nclass SignupSchema(BaseModel):\n    name: str\n    phone: str\n    password: str\n    role: str  # \"admin\" or \"user\"\ndef create_access_token(data: dict, expires_delta: timedelta = None):\n    to_encode = data.copy()",
+        "detail": "auth_service.app.controllers.auth_controller",
+        "documentation": {}
+    },
+    {
+        "label": "SignupSchema",
+        "kind": 6,
+        "importPath": "auth_service.app.controllers.auth_controller",
+        "description": "auth_service.app.controllers.auth_controller",
+        "peekOfCode": "class SignupSchema(BaseModel):\n    name: str\n    phone: str\n    password: str\n    role: str  # \"admin\" or \"user\"\ndef create_access_token(data: dict, expires_delta: timedelta = None):\n    to_encode = data.copy()\n    expire = datetime.utcnow() + (expires_delta or timedelta(minutes=ACCESS_TOKEN_EXPIRE_MINUTES))\n    to_encode.update({\"exp\": expire})\n    return jwt.encode(to_encode, SECRET_KEY, algorithm=ALGORITHM)",
+        "detail": "auth_service.app.controllers.auth_controller",
+        "documentation": {}
+    },
+    {
+        "label": "create_access_token",
+        "kind": 2,
+        "importPath": "auth_service.app.controllers.auth_controller",
+        "description": "auth_service.app.controllers.auth_controller",
+        "peekOfCode": "def create_access_token(data: dict, expires_delta: timedelta = None):\n    to_encode = data.copy()\n    expire = datetime.utcnow() + (expires_delta or timedelta(minutes=ACCESS_TOKEN_EXPIRE_MINUTES))\n    to_encode.update({\"exp\": expire})\n    return jwt.encode(to_encode, SECRET_KEY, algorithm=ALGORITHM)\n@auth_router.post(\"/signup\")\nasync def signup(s: SignupSchema):\n    existing = await User.get_or_none(phone=s.phone)\n    if existing:\n        raise HTTPException(status_code=400, detail=\"Phone already registered\")",
+        "detail": "auth_service.app.controllers.auth_controller",
+        "documentation": {}
+    },
+    {
+        "label": "security",
+        "kind": 5,
+        "importPath": "auth_service.app.controllers.auth_controller",
+        "description": "auth_service.app.controllers.auth_controller",
+        "peekOfCode": "security = HTTPBearer()\napp = FastAPI(title=\"Auth Service\")\nauth_router = APIRouter( tags=[\"Authentication\"])\nSECRET_KEY = os.getenv(\"SECRET_KEY\", \"dev-secret\")\nALGORITHM = \"HS256\"\nACCESS_TOKEN_EXPIRE_MINUTES = 30\nclass LoginSchema(BaseModel):\n    phone: str\n    password: str\nclass SignupSchema(BaseModel):",
+        "detail": "auth_service.app.controllers.auth_controller",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "auth_service.app.controllers.auth_controller",
+        "description": "auth_service.app.controllers.auth_controller",
+        "peekOfCode": "app = FastAPI(title=\"Auth Service\")\nauth_router = APIRouter( tags=[\"Authentication\"])\nSECRET_KEY = os.getenv(\"SECRET_KEY\", \"dev-secret\")\nALGORITHM = \"HS256\"\nACCESS_TOKEN_EXPIRE_MINUTES = 30\nclass LoginSchema(BaseModel):\n    phone: str\n    password: str\nclass SignupSchema(BaseModel):\n    name: str",
+        "detail": "auth_service.app.controllers.auth_controller",
+        "documentation": {}
+    },
+    {
+        "label": "auth_router",
+        "kind": 5,
+        "importPath": "auth_service.app.controllers.auth_controller",
+        "description": "auth_service.app.controllers.auth_controller",
+        "peekOfCode": "auth_router = APIRouter( tags=[\"Authentication\"])\nSECRET_KEY = os.getenv(\"SECRET_KEY\", \"dev-secret\")\nALGORITHM = \"HS256\"\nACCESS_TOKEN_EXPIRE_MINUTES = 30\nclass LoginSchema(BaseModel):\n    phone: str\n    password: str\nclass SignupSchema(BaseModel):\n    name: str\n    phone: str",
+        "detail": "auth_service.app.controllers.auth_controller",
+        "documentation": {}
+    },
+    {
+        "label": "SECRET_KEY",
+        "kind": 5,
+        "importPath": "auth_service.app.controllers.auth_controller",
+        "description": "auth_service.app.controllers.auth_controller",
+        "peekOfCode": "SECRET_KEY = os.getenv(\"SECRET_KEY\", \"dev-secret\")\nALGORITHM = \"HS256\"\nACCESS_TOKEN_EXPIRE_MINUTES = 30\nclass LoginSchema(BaseModel):\n    phone: str\n    password: str\nclass SignupSchema(BaseModel):\n    name: str\n    phone: str\n    password: str",
+        "detail": "auth_service.app.controllers.auth_controller",
+        "documentation": {}
+    },
+    {
+        "label": "ALGORITHM",
+        "kind": 5,
+        "importPath": "auth_service.app.controllers.auth_controller",
+        "description": "auth_service.app.controllers.auth_controller",
+        "peekOfCode": "ALGORITHM = \"HS256\"\nACCESS_TOKEN_EXPIRE_MINUTES = 30\nclass LoginSchema(BaseModel):\n    phone: str\n    password: str\nclass SignupSchema(BaseModel):\n    name: str\n    phone: str\n    password: str\n    role: str  # \"admin\" or \"user\"",
+        "detail": "auth_service.app.controllers.auth_controller",
+        "documentation": {}
+    },
+    {
+        "label": "ACCESS_TOKEN_EXPIRE_MINUTES",
+        "kind": 5,
+        "importPath": "auth_service.app.controllers.auth_controller",
+        "description": "auth_service.app.controllers.auth_controller",
+        "peekOfCode": "ACCESS_TOKEN_EXPIRE_MINUTES = 30\nclass LoginSchema(BaseModel):\n    phone: str\n    password: str\nclass SignupSchema(BaseModel):\n    name: str\n    phone: str\n    password: str\n    role: str  # \"admin\" or \"user\"\ndef create_access_token(data: dict, expires_delta: timedelta = None):",
+        "detail": "auth_service.app.controllers.auth_controller",
+        "documentation": {}
+    },
+    {
+        "label": "DATABASE_URL",
+        "kind": 5,
+        "importPath": "auth_service.app.helpers.tortoise_config",
+        "description": "auth_service.app.helpers.tortoise_config",
+        "peekOfCode": "DATABASE_URL = os.getenv(\"DATABASE_URL\")\nif not DATABASE_URL:\n    raise RuntimeError(\"DATABASE_URL not set in .env\")\n# Tortoise ORM config\nTORTOISE_ORM = {\n    \"connections\": {\n        \"default\": DATABASE_URL\n    },\n    \"apps\": {\n        \"models\": {",
+        "detail": "auth_service.app.helpers.tortoise_config",
+        "documentation": {}
+    },
+    {
+        "label": "TORTOISE_ORM",
+        "kind": 5,
+        "importPath": "auth_service.app.helpers.tortoise_config",
+        "description": "auth_service.app.helpers.tortoise_config",
+        "peekOfCode": "TORTOISE_ORM = {\n    \"connections\": {\n        \"default\": DATABASE_URL\n    },\n    \"apps\": {\n        \"models\": {\n            \"models\": [\"app.models\", \"app.models.user\"],\n            \"default_connection\": \"default\",\n        }\n    }",
+        "detail": "auth_service.app.helpers.tortoise_config",
+        "documentation": {}
+    },
+    {
+        "label": "User",
+        "kind": 6,
+        "importPath": "auth_service.app.models.user",
+        "description": "auth_service.app.models.user",
+        "peekOfCode": "class User(Model):\n    id = fields.IntField(pk=True)\n    name = fields.CharField(max_length=100)\n    password = fields.CharField(max_length=128)  # You can adjust length based on your hash\n    phone = fields.CharField(max_length=15, unique=True)\n    created_at = fields.DatetimeField(auto_now_add=True)\n    role = fields.CharField(max_length=50)\n    def __str__(self):\n        return f\"User(name={self.name}, phone={self.phone}, role={self.role})\"",
+        "detail": "auth_service.app.models.user",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "auth_service.app.main",
+        "description": "auth_service.app.main",
+        "peekOfCode": "app = FastAPI(lifespan=lifespan)\napp.add_middleware(\n    CORSMiddleware,\n    allow_origins=[\"*\"],  # Allow these origins to make requests\n    allow_credentials=True,\n    allow_methods=[\"*\"],  # Allow all HTTP methods (GET, POST, PUT, DELETE, etc.)\n    allow_headers=[\"*\"],  # Allow all headers\n)\n@app.get(\"/health\")\nasync def is_running():",
+        "detail": "auth_service.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "OrderItemIn",
+        "kind": 6,
+        "importPath": "order_service.app.controllers.order_controler",
+        "description": "order_service.app.controllers.order_controler",
+        "peekOfCode": "class OrderItemIn(BaseModel):\n    product_id: int\n    product_name: str\n    price: float\n    quantity: int\nclass OrderCreate(BaseModel):\n    items: List[OrderItemIn]\nclass OrderOutItem(OrderItemIn):\n    id: int\nclass OrderOut(BaseModel):",
+        "detail": "order_service.app.controllers.order_controler",
+        "documentation": {}
+    },
+    {
+        "label": "OrderCreate",
+        "kind": 6,
+        "importPath": "order_service.app.controllers.order_controler",
+        "description": "order_service.app.controllers.order_controler",
+        "peekOfCode": "class OrderCreate(BaseModel):\n    items: List[OrderItemIn]\nclass OrderOutItem(OrderItemIn):\n    id: int\nclass OrderOut(BaseModel):\n    id: int\n    user_phone: str\n    total_amount: float\n    status: str\n    created_at: str",
+        "detail": "order_service.app.controllers.order_controler",
+        "documentation": {}
+    },
+    {
+        "label": "OrderOutItem",
+        "kind": 6,
+        "importPath": "order_service.app.controllers.order_controler",
+        "description": "order_service.app.controllers.order_controler",
+        "peekOfCode": "class OrderOutItem(OrderItemIn):\n    id: int\nclass OrderOut(BaseModel):\n    id: int\n    user_phone: str\n    total_amount: float\n    status: str\n    created_at: str\n    items: List[OrderOutItem]\norder_router = APIRouter(prefix=\"/orders\", tags=[\"Orders\"])",
+        "detail": "order_service.app.controllers.order_controler",
+        "documentation": {}
+    },
+    {
+        "label": "OrderOut",
+        "kind": 6,
+        "importPath": "order_service.app.controllers.order_controler",
+        "description": "order_service.app.controllers.order_controler",
+        "peekOfCode": "class OrderOut(BaseModel):\n    id: int\n    user_phone: str\n    total_amount: float\n    status: str\n    created_at: str\n    items: List[OrderOutItem]\norder_router = APIRouter(prefix=\"/orders\", tags=[\"Orders\"])\nhttp_bearer = HTTPBearer()\nSECRET_KEY = os.getenv(\"SECRET_KEY\")",
+        "detail": "order_service.app.controllers.order_controler",
+        "documentation": {}
+    },
+    {
+        "label": "verify_token",
+        "kind": 2,
+        "importPath": "order_service.app.controllers.order_controler",
+        "description": "order_service.app.controllers.order_controler",
+        "peekOfCode": "def verify_token(credentials: HTTPAuthorizationCredentials = Depends(http_bearer)):\n    token = credentials.credentials\n    try:\n        payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])\n    except JWTError:\n        raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail=\"Invalid token\")\n    phone = payload.get(\"sub\")\n    role = payload.get(\"role\")\n    if not phone or not role:\n        raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail=\"Invalid token payload\")",
+        "detail": "order_service.app.controllers.order_controler",
+        "documentation": {}
+    },
+    {
+        "label": "require_admin",
+        "kind": 2,
+        "importPath": "order_service.app.controllers.order_controler",
+        "description": "order_service.app.controllers.order_controler",
+        "peekOfCode": "def require_admin(token_data = Depends(verify_token)):\n    if token_data[\"role\"] != \"admin\":\n        raise HTTPException(status_code=status.HTTP_403_FORBIDDEN, detail=\"Admins only\")\n    return token_data\n@order_router.post(\"/\", response_model=dict)\nasync def place_order(order_data: OrderCreate, token_data=Depends(verify_token)):\n    total = sum(item.price * item.quantity for item in order_data.items)\n    order = await Order.create(user_phone=token_data[\"phone\"], total_amount=total)\n    for item in order_data.items:\n        await OrderItem.create(",
+        "detail": "order_service.app.controllers.order_controler",
+        "documentation": {}
+    },
+    {
+        "label": "order_router",
+        "kind": 5,
+        "importPath": "order_service.app.controllers.order_controler",
+        "description": "order_service.app.controllers.order_controler",
+        "peekOfCode": "order_router = APIRouter(prefix=\"/orders\", tags=[\"Orders\"])\nhttp_bearer = HTTPBearer()\nSECRET_KEY = os.getenv(\"SECRET_KEY\")\nALGORITHM = \"HS256\"\ndef verify_token(credentials: HTTPAuthorizationCredentials = Depends(http_bearer)):\n    token = credentials.credentials\n    try:\n        payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])\n    except JWTError:\n        raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail=\"Invalid token\")",
+        "detail": "order_service.app.controllers.order_controler",
+        "documentation": {}
+    },
+    {
+        "label": "http_bearer",
+        "kind": 5,
+        "importPath": "order_service.app.controllers.order_controler",
+        "description": "order_service.app.controllers.order_controler",
+        "peekOfCode": "http_bearer = HTTPBearer()\nSECRET_KEY = os.getenv(\"SECRET_KEY\")\nALGORITHM = \"HS256\"\ndef verify_token(credentials: HTTPAuthorizationCredentials = Depends(http_bearer)):\n    token = credentials.credentials\n    try:\n        payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])\n    except JWTError:\n        raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail=\"Invalid token\")\n    phone = payload.get(\"sub\")",
+        "detail": "order_service.app.controllers.order_controler",
+        "documentation": {}
+    },
+    {
+        "label": "SECRET_KEY",
+        "kind": 5,
+        "importPath": "order_service.app.controllers.order_controler",
+        "description": "order_service.app.controllers.order_controler",
+        "peekOfCode": "SECRET_KEY = os.getenv(\"SECRET_KEY\")\nALGORITHM = \"HS256\"\ndef verify_token(credentials: HTTPAuthorizationCredentials = Depends(http_bearer)):\n    token = credentials.credentials\n    try:\n        payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])\n    except JWTError:\n        raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail=\"Invalid token\")\n    phone = payload.get(\"sub\")\n    role = payload.get(\"role\")",
+        "detail": "order_service.app.controllers.order_controler",
+        "documentation": {}
+    },
+    {
+        "label": "ALGORITHM",
+        "kind": 5,
+        "importPath": "order_service.app.controllers.order_controler",
+        "description": "order_service.app.controllers.order_controler",
+        "peekOfCode": "ALGORITHM = \"HS256\"\ndef verify_token(credentials: HTTPAuthorizationCredentials = Depends(http_bearer)):\n    token = credentials.credentials\n    try:\n        payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])\n    except JWTError:\n        raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail=\"Invalid token\")\n    phone = payload.get(\"sub\")\n    role = payload.get(\"role\")\n    if not phone or not role:",
+        "detail": "order_service.app.controllers.order_controler",
+        "documentation": {}
+    },
+    {
+        "label": "DATABASE_URL",
+        "kind": 5,
+        "importPath": "order_service.app.helpers.tortoise_config",
+        "description": "order_service.app.helpers.tortoise_config",
+        "peekOfCode": "DATABASE_URL = os.getenv(\"DATABASE_URL\")\nif not DATABASE_URL:\n    raise RuntimeError(\"DATABASE_URL not set in .env\")\n# Tortoise ORM config\nTORTOISE_ORM = {\n    \"connections\": {\n        \"default\": DATABASE_URL\n    },\n    \"apps\": {\n        \"models\": {",
+        "detail": "order_service.app.helpers.tortoise_config",
+        "documentation": {}
+    },
+    {
+        "label": "TORTOISE_ORM",
+        "kind": 5,
+        "importPath": "order_service.app.helpers.tortoise_config",
+        "description": "order_service.app.helpers.tortoise_config",
+        "peekOfCode": "TORTOISE_ORM = {\n    \"connections\": {\n        \"default\": DATABASE_URL\n    },\n    \"apps\": {\n        \"models\": {\n            \"models\": [\"app.models\", \"app.models.order\"],\n            \"default_connection\": \"default\",\n        }\n    }",
+        "detail": "order_service.app.helpers.tortoise_config",
+        "documentation": {}
+    },
+    {
+        "label": "Order",
+        "kind": 6,
+        "importPath": "order_service.app.models.order",
+        "description": "order_service.app.models.order",
+        "peekOfCode": "class Order(Model):\n    id = fields.IntField(pk=True)\n    user_phone = fields.CharField(max_length=20)  # Reference via phone (JWT)\n    total_amount = fields.DecimalField(max_digits=10, decimal_places=2)\n    status = fields.CharField(max_length=20, default=\"pending\")  # pending, shipped, delivered, canceled\n    created_at = fields.DatetimeField(auto_now_add=True)\n    class Meta:\n        table = \"orders\"\nclass OrderItem(Model):\n    id = fields.IntField(pk=True)",
+        "detail": "order_service.app.models.order",
+        "documentation": {}
+    },
+    {
+        "label": "OrderItem",
+        "kind": 6,
+        "importPath": "order_service.app.models.order",
+        "description": "order_service.app.models.order",
+        "peekOfCode": "class OrderItem(Model):\n    id = fields.IntField(pk=True)\n    order = fields.ForeignKeyField(\"models.Order\", related_name=\"items\")\n    product_id = fields.IntField()\n    product_name = fields.CharField(max_length=255)\n    quantity = fields.IntField()\n    price = fields.DecimalField(max_digits=10, decimal_places=2)\n    class Meta:\n        table = \"order_items\"",
+        "detail": "order_service.app.models.order",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "order_service.app.main",
+        "description": "order_service.app.main",
+        "peekOfCode": "app = FastAPI(lifespan=lifespan)\napp.include_router(order_router, prefix=\"/auth\")",
+        "detail": "order_service.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "ProductIn",
+        "kind": 6,
+        "importPath": "product_service.app.controllers.product_controller",
+        "description": "product_service.app.controllers.product_controller",
+        "peekOfCode": "class ProductIn(BaseModel):\n    name: str\n    price: float\n    description: str | None = None\n    quantity: int = 0\n@product_router.post(\"/create\")\nasync def create_product(product: ProductIn):\n    p = await Product.create(\n        name=product.name,\n        price=product.price,",
+        "detail": "product_service.app.controllers.product_controller",
+        "documentation": {}
+    },
+    {
+        "label": "product_router",
+        "kind": 5,
+        "importPath": "product_service.app.controllers.product_controller",
+        "description": "product_service.app.controllers.product_controller",
+        "peekOfCode": "product_router = APIRouter(tags=[\"Products\"])\nhttp_bearer = HTTPBearer()\nSECRET_KEY = os.getenv(\"SECRET_KEY\")\nALGORITHM = \"HS256\"\nclass ProductIn(BaseModel):\n    name: str\n    price: float\n    description: str | None = None\n    quantity: int = 0\n@product_router.post(\"/create\")",
+        "detail": "product_service.app.controllers.product_controller",
+        "documentation": {}
+    },
+    {
+        "label": "http_bearer",
+        "kind": 5,
+        "importPath": "product_service.app.controllers.product_controller",
+        "description": "product_service.app.controllers.product_controller",
+        "peekOfCode": "http_bearer = HTTPBearer()\nSECRET_KEY = os.getenv(\"SECRET_KEY\")\nALGORITHM = \"HS256\"\nclass ProductIn(BaseModel):\n    name: str\n    price: float\n    description: str | None = None\n    quantity: int = 0\n@product_router.post(\"/create\")\nasync def create_product(product: ProductIn):",
+        "detail": "product_service.app.controllers.product_controller",
+        "documentation": {}
+    },
+    {
+        "label": "SECRET_KEY",
+        "kind": 5,
+        "importPath": "product_service.app.controllers.product_controller",
+        "description": "product_service.app.controllers.product_controller",
+        "peekOfCode": "SECRET_KEY = os.getenv(\"SECRET_KEY\")\nALGORITHM = \"HS256\"\nclass ProductIn(BaseModel):\n    name: str\n    price: float\n    description: str | None = None\n    quantity: int = 0\n@product_router.post(\"/create\")\nasync def create_product(product: ProductIn):\n    p = await Product.create(",
+        "detail": "product_service.app.controllers.product_controller",
+        "documentation": {}
+    },
+    {
+        "label": "ALGORITHM",
+        "kind": 5,
+        "importPath": "product_service.app.controllers.product_controller",
+        "description": "product_service.app.controllers.product_controller",
+        "peekOfCode": "ALGORITHM = \"HS256\"\nclass ProductIn(BaseModel):\n    name: str\n    price: float\n    description: str | None = None\n    quantity: int = 0\n@product_router.post(\"/create\")\nasync def create_product(product: ProductIn):\n    p = await Product.create(\n        name=product.name,",
+        "detail": "product_service.app.controllers.product_controller",
+        "documentation": {}
+    },
+    {
+        "label": "DATABASE_URL",
+        "kind": 5,
+        "importPath": "product_service.app.helpers.tortoise_config",
+        "description": "product_service.app.helpers.tortoise_config",
+        "peekOfCode": "DATABASE_URL = os.getenv(\"DATABASE_URL\")\nif not DATABASE_URL:\n    raise RuntimeError(\"DATABASE_URL not set in .env\")\n# Tortoise ORM config\nTORTOISE_ORM = {\n    \"connections\": {\n        \"default\": DATABASE_URL\n    },\n    \"apps\": {\n        \"models\": {",
+        "detail": "product_service.app.helpers.tortoise_config",
+        "documentation": {}
+    },
+    {
+        "label": "TORTOISE_ORM",
+        "kind": 5,
+        "importPath": "product_service.app.helpers.tortoise_config",
+        "description": "product_service.app.helpers.tortoise_config",
+        "peekOfCode": "TORTOISE_ORM = {\n    \"connections\": {\n        \"default\": DATABASE_URL\n    },\n    \"apps\": {\n        \"models\": {\n            \"models\": [\"app.models\", \"app.models.user\",\"app.models.product\"],\n            \"default_connection\": \"default\",\n        }\n    }",
+        "detail": "product_service.app.helpers.tortoise_config",
+        "documentation": {}
+    },
+    {
+        "label": "Product",
+        "kind": 6,
+        "importPath": "product_service.app.models.product",
+        "description": "product_service.app.models.product",
+        "peekOfCode": "class Product(Model):\n    id = fields.IntField(pk=True)\n    name = fields.CharField(max_length=255, unique=True)\n    price = fields.DecimalField(max_digits=10, decimal_places=2)\n    description = fields.TextField(null=True)\n    in_stock = fields.BooleanField(default=True)\n    quantity = fields.IntField(default=0)\n    created_at = fields.DatetimeField(auto_now_add=True)\n    updated_at = fields.DatetimeField(auto_now=True)\n    class Meta:",
+        "detail": "product_service.app.models.product",
+        "documentation": {}
+    },
+    {
+        "label": "User",
+        "kind": 6,
+        "importPath": "product_service.app.models.user",
+        "description": "product_service.app.models.user",
+        "peekOfCode": "class User(Model):\n    id = fields.IntField(pk=True)\n    name = fields.CharField(max_length=100)\n    password = fields.CharField(max_length=128)  # You can adjust length based on your hash\n    phone = fields.CharField(max_length=15, unique=True)\n    created_at = fields.DatetimeField(auto_now_add=True)\n    role = fields.CharField(max_length=50)\n    def __str__(self):\n        return f\"User(name={self.name}, phone={self.phone}, role={self.role})\"",
+        "detail": "product_service.app.models.user",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "product_service.app.main",
+        "description": "product_service.app.main",
+        "peekOfCode": "app = FastAPI(lifespan=lifespan)\napp.add_middleware(\n    CORSMiddleware,\n    allow_origins=[\"*\"],  # Allow these origins to make requests\n    allow_credentials=True,\n    allow_methods=[\"*\"],  # Allow all HTTP methods (GET, POST, PUT, DELETE, etc.)\n    allow_headers=[\"*\"],  # Allow all headers\n)\n@app.get(\"/health\")\nasync def is_running():",
+        "detail": "product_service.app.main",
+        "documentation": {}
+    }
+]
